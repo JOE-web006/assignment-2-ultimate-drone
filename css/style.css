@@ -1,0 +1,45 @@
+* { padding: 0; margin: 0; box-sizing: border-box; }
+.clr { clear: both; }
+body { font-family: Arial, sans-serif; }
+
+header { background-color: lightgray; padding: 15px; }
+.logo { float: left; }
+.logo img { float: left; width: 40px; background-color: blue; }
+.logo h1 { float: left; font-size: 24px; line-height: 40px; margin-left: 10px; }
+nav { float: right; line-height: 40px; }
+nav a { margin-left: 20px; text-decoration: none; color: black; }
+
+.hero-image, .hero-info { float: left; width: 50%; padding: 20px; }
+.hero-image img { width: 80%; }
+.hero-info h2, .hero-info h3, .hero-info p { margin: 15px 0; }
+
+section h2 { margin: 20px; }
+.rate { margin: 0 20px; }
+
+.card { float: left; width: 31%; margin: 1%; padding: 20px; background-color: lightgray; }
+.review { width: 48%; }
+.product { width: 23%; }
+.card img { width: 100%; }
+
+button {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.hero-info button + button { background-color: gray; margin-left: 10px; }
+.product button { background-color: green; }
+
+.banner { background-color: navy; color: white; padding: 30px; margin: 1%; }
+.banner a {
+  display: inline-block;
+  background-color: orange;
+  color: black;
+  padding: 10px 20px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+footer { background-color: black; color: white; text-align: center; padding: 20px; }
